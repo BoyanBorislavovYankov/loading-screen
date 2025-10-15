@@ -1,9 +1,9 @@
 import * as PIXI from 'pixi.js';
-import { HelloWorld } from './scenes/helloWorld';
+import { HelloWorld } from './scenes/loading';
 
 const load = (app: PIXI.Application) => {
     return new Promise<void>((resolve) => {
-        app.loader.add('assets/hello-world.png').load(() => {
+        app.loader.add('assets/loadingImage.png').load(() => {
             resolve();
         });
     });
